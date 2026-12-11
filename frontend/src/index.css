@@ -1,0 +1,31 @@
+
+@import "tailwindcss";
+
+@theme {
+  --color-ruby: #15965b;
+  --color-ruby-dark: #087344;
+  --color-ruby-navy: #172b36;
+  --color-ruby-cream: #fafaf8;
+
+  --animate-hero-enter: hero-enter 1.2s ease-out both;
+
+  @keyframes hero-enter {
+    from {
+      opacity: 0;
+      transform: translateY(25px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
